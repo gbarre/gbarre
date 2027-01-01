@@ -54,11 +54,26 @@
 
 ## 🏹 Projets publics
 
+### Jeux
+
+| Projet | Description | Techno | En ligne |
+| --- | --- | --- | --- |
+| [Graines de discorde](https://github.com/gbarre/Graines-de-discorde) | Radis contre navets : artillerie au tour par tour, mode histoire et niveaux d'évacuation, en 2D ou 2,5D | JavaScript · Three.js | [Jouer](https://gbarre.github.io/Graines-de-discorde/) |
+| [Les Geôles de Karnoth](https://github.com/gbarre/geoles-de-karnoth) | Dungeon crawler en 3D subjective, au style pixelisé des années 90, avec générateur de donjons | JavaScript · Three.js | [Jouer](https://gbarre.github.io/geoles-de-karnoth/) |
+| [Bingo des voitures](https://github.com/gbarre/bingo) | Un bingo à jouer en voiture pendant les trajets, même hors ligne | Angular | [Jouer](https://gbarre.github.io/bingo/) |
+
+### Applis web
+
+| Projet | Description | Techno | En ligne |
+| --- | --- | --- | --- |
+| [Sybelles Compare](https://github.com/gbarre/Sybelles-Compare) | Trouver la combinaison de forfaits de ski la moins chère aux Sybelles, au départ du Corbier | JavaScript | [Ouvrir](https://gbarre.github.io/Sybelles-Compare/) |
+| [Xia Express Web](https://github.com/gbarre/xiaExpressWeb) | Créer des images interactives, entièrement dans le navigateur | JavaScript | [Ouvrir](https://gbarre.github.io/xiaExpressWeb/) |
+
 ### Tir à l'arc
 
 | Projet | Description | Techno |
 | --- | --- | --- |
-| [arbitools](https://github.com/gbarre/arbitools) | Réviser et s'entraîner sur la réglementation FFTA (outil pédagogique, non officiel) | Angular |
+| [arbitools](https://github.com/gbarre/arbitools) | Réviser et s'entraîner sur la réglementation FFTA (outil pédagogique, non officiel) — [en ligne](https://gbarre.github.io/arbitools/) | Angular |
 | [chrono](https://github.com/gbarre/chrono) | Chrono d'entraînement dans les conditions d'un tir en salle | JavaScript |
 | [arcpontoise/palmares](https://github.com/arcpontoise/palmares) | Palmarès des archers de la compagnie, collecté depuis l'espace licencié FFTA et publié sur GitHub Pages | Python |
 | [arcpontoise/infos](https://github.com/arcpontoise/infos) | Planning et tarifs générés depuis du YAML — les totaux sont calculés, jamais saisis | Python · Jinja2 |
@@ -70,7 +85,7 @@
 | Projet | Description | Techno |
 | --- | --- | --- |
 | [delete_all_messages](https://github.com/gbarre/delete_all_messages) | Extension Thunderbird pour vider un dossier en une action | JavaScript |
-| [ulauncher-vscode-directories](https://github.com/gbarre/ulauncher-vscode-directories) | Retrouver et ouvrir ses projets VS Code / VSCodium depuis Ulauncher | Python |
+| [ulauncher-vscode-directories](https://github.com/gbarre/ulauncher-vscode-directories) | Retrouver un projet ou n'importe quel dossier et l'ouvrir dans VS Code / VSCodium depuis Ulauncher | Python |
 | [ulauncher-terminator](https://github.com/gbarre/ulauncher-terminator) | Ouvrir Terminator dans un dossier, avec autocomplétion | Python |
 | [libreoffice-recent](https://github.com/gbarre/libreoffice-recent) | Rouvrir ses fichiers LibreOffice récents depuis Ulauncher | Python |
 | [k8s-nodes-update](https://github.com/gbarre/k8s-nodes-update) | Mise à jour des nœuds d'un cluster Kubernetes, pilotée dans Terminator | Bash |
@@ -80,7 +95,7 @@
 | Projet | Description | Techno |
 | --- | --- | --- |
 | [teleinfo-linky-with-raspberry](https://github.com/gbarre/teleinfo-linky-with-raspberry) | Suivre sa consommation électrique en temps réel via la prise TIC du Linky | Python |
-| [xiaExpressAndroid](https://github.com/gbarre/xiaExpressAndroid) / [xiaExpressiOS](https://github.com/gbarre/xiaExpressiOS) | Xia Express : créer des images interactives sur mobile | Java · Swift |
+| [xiaExpressAndroid](https://github.com/gbarre/xiaExpressAndroid) / [xiaExpressiOS](https://github.com/gbarre/xiaExpressiOS) | Xia Express : les applis d'origine pour tablettes, avant la version web | Java · Swift |
 | [LLDVELH](https://github.com/gbarre/LLDVELH) | Gérer son personnage de « Livre dont vous êtes le héros » | Flask |
 | [chuck](https://github.com/gbarre/chuck) | Les Chuck Norris facts, traduits en français via DeepL | Bash |
 
